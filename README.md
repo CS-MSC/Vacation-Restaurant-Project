@@ -38,8 +38,8 @@ None
 **Requirements:** Python 3 (standard library only, no packages to install).
  
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/CS-MSC/Vacation-Restaurant-Project.git
+cd Vacation-Restaurant-Project
 python user_inputs.py
 ```
  
